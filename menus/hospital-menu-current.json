@@ -1,487 +1,503 @@
 {
   "title": "BUÜ Hastane Yemek Menüsü",
   "source": "BUÜ Hastanesi Aylık Hasta/Refakatçi Personel Normal Menü Formu",
-  "month": 11,
+  "month": 12,
   "year": 2026,
   "days": [
     {
-      "date": "2026-11-01",
-      "weekday": "Pazar",
-      "lunch": [
-        "Kıymalı Kabak Dolma / Yoğurt",
-        "Tavuksuyu Çorba",
-        "Çoban Salata",
-        "Süt Helva"
-      ],
-      "dinner": [
-        "Et Sote / Küp Patates",
-        "Abant Çorba",
-        "Peynirli Erişte",
-        "Meyve Suyu"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "weekday": "Pazartesi",
-      "lunch": [
-        "Karışık Tahıllı Piliç / Soslu Makarna",
-        "Kremalı Mantar Çorba",
-        "Karışık Salata",
-        "Meyve Suyu"
-      ],
-      "dinner": [
-        "Etli Bezelye",
-        "Düğün Çorba",
-        "Tel Şehriyeli Pirinç Pilavı",
-        "Cacık"
-      ]
-    },
-    {
-      "date": "2026-11-03",
+      "date": "2026-12-01",
       "weekday": "Salı",
       "lunch": [
-        "Mantı",
-        "Mercimek Çorba",
-        "Zeytinyağlı Taze Fasulye",
-        "Aşure"
-      ],
-      "dinner": [
-        "Haşlama Et",
-        "Şehriye Çorba",
-        "Yoğurtlu Karışık Kızartma",
-        "Kalburabastı"
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "weekday": "Çarşamba",
-      "lunch": [
-        "Fırın Piliç But / Pirinç Pilavı",
-        "Ezogelin Çorba",
-        "Ayran",
-        "Saray Sarma"
-      ],
-      "dinner": [
-        "Izgara Köfte / Domates",
-        "Mercimek Çorba",
-        "Soslu Makarna",
-        "Ayran"
-      ]
-    },
-    {
-      "date": "2026-11-05",
-      "weekday": "Perşembe",
-      "lunch": [
-        "Patlıcan Kebabı",
-        "Sebze Çorba",
-        "Bulgur Pilavı",
-        "Yoğurt"
-      ],
-      "dinner": [
-        "Kaşarlı Piliç Pane / Elma Dilim Patates",
-        "Ezogelin Çorba",
-        "Ispanak Borani",
-        "Prenses Tatlısı"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "weekday": "Cuma",
-      "lunch": [
-        "Arnavut Ciğeri / Küp Patates",
-        "Tutmaç Çorba",
-        "Çoban Salata",
-        "Sütlü Hindistancevizli Baklava"
-      ],
-      "dinner": [
-        "Mantı",
-        "Tarhana Çorba",
-        "Salata Günü",
-        "Meyve"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "weekday": "Cumartesi",
-      "lunch": [
-        "Kıymalı Lahana Sarma / Yoğurt",
-        "Düğün Çorba",
-        "Mevsim Salata",
-        "Şekerpare"
-      ],
-      "dinner": [
-        "Etli Nohut",
-        "Sebze Çorba",
-        "Bulgur Pilavı",
-        "Cacık"
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "weekday": "Pazar",
-      "lunch": [
-        "Piliç Etli Çardak Kebabı",
-        "Tarhana Çorba",
-        "İç Pilav",
-        "Yoğurt"
-      ],
-      "dinner": [
-        "Terbiyeli Köfte",
-        "Ispanaklı Gül Böreği",
-        "Ayran",
-        "Peynir Tatlısı"
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "weekday": "Pazartesi",
-      "lunch": [
-        "Piliç Tantuni",
-        "Dereotlu Kabak Çorba",
-        "Bulgur Pilavı",
-        "Meyve Suyu"
-      ],
-      "dinner": [
-        "Kıymalı Kabak Dolma / Yoğurt",
-        "Tavuksuyu Çorba",
-        "Mevsim Salata",
-        "Halka Tatlısı"
-      ]
-    },
-    {
-      "date": "2026-11-10",
-      "weekday": "Salı",
-      "lunch": [
-        "Kıymalı Sebze Graten",
-        "Mantı Çorba",
-        "Peynirli Erişte",
-        "Yoğurt"
-      ],
-      "dinner": [
-        "Karışık Tahıllı Piliç / Soslu Makarna",
-        "Kremalı Mantar Çorba",
-        "Karışık Salata",
-        "Meyve Suyu"
-      ]
-    },
-    {
-      "date": "2026-11-11",
-      "weekday": "Çarşamba",
-      "lunch": [
-        "Etli Kuru Fasulye",
-        "Arpa Şehriyeli Pirinç Pilavı",
-        "Karışık Turşu",
-        "Süt Helva"
-      ],
-      "dinner": [
-        "Arnavut Ciğeri / Küp Patates",
-        "Ezogelin Çorba",
-        "Mevsim Salata",
-        "Ballı Balım"
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "weekday": "Perşembe",
-      "lunch": [
-        "Balık Tava",
-        "Kremalı Mantar Çorba",
-        "Mevsim Salata",
-        "Meyve"
-      ],
-      "dinner": [
-        "Etli Taze Fasulye",
-        "Tarhana Çorba",
-        "Peynirli Puf Böreği",
-        "Cacık"
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "weekday": "Cuma",
-      "lunch": [
-        "Piliç Döner / Pirinç Pilavı",
-        "Mercimek Çorba",
-        "Ayran",
-        "Şekerpare"
-      ],
-      "dinner": [
-        "Etli Çoban Kavurma / Küp Patates",
-        "Naneli Yoğurt Çorba",
-        "Çiğ Köfte",
-        "Ayran"
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "weekday": "Cumartesi",
-      "lunch": [
-        "Kadınbudu Köfte / Püre",
-        "Mantı Çorba",
-        "Piyaz",
-        "Karbeyaz Tatlısı"
-      ],
-      "dinner": [
-        "Piliç Etli Çardak Kebabı",
-        "Tarhana Çorba",
-        "Arpa Şehriyeli Pirinç Pilavı",
-        "Yoğurt"
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "weekday": "Pazar",
-      "lunch": [
-        "Haşlama Et",
-        "Anadolu Çorba",
-        "Napoliten Soslu Makarna",
-        "Meyve"
-      ],
-      "dinner": [
-        "Kıymalı Ispanak / Yoğurt",
-        "Ezogelin Çorba",
-        "Peynirli Su Böreği",
-        "Meyve Suyu"
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "weekday": "Pazartesi",
-      "lunch": [
-        "Fırın Piliç Baget / İç Pilav",
-        "Tarhana Çorba",
-        "Yoğurt",
-        "Kemalpaşa Tatlısı"
-      ],
-      "dinner": [
-        "İsveç Köfte",
-        "Kremalı Mantar Çorba",
-        "Zeytinyağlı Barbunya Pilaki",
-        "Meyve"
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "weekday": "Salı",
-      "lunch": [
-        "Orman Kebap",
-        "Ezogelin Çorba",
-        "Makarna Günü",
-        "Meyve"
-      ],
-      "dinner": [
-        "Kaşarlı Piliç Pane / Haşlanmış Sebze",
-        "Düğün Çorba",
-        "Akdeniz Salata",
-        "Prenses Tatlısı"
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "weekday": "Çarşamba",
-      "lunch": [
-        "Arnavut Ciğeri / Küp Patates",
-        "Sebze Çorba",
-        "Mevsim Salata",
-        "Aşure"
-      ],
-      "dinner": [
         "Etli Türlü",
-        "Tutmaç Çorba",
+        "Tavuksuyu Çorba",
+        "Peynirli Su Böreği",
+        "Cacık"
+      ],
+      "dinner": [
+        "İnegöl Köfte / Sebzeli Pirinç Pilavı",
+        "Mercimek Çorba",
+        "Ayran",
+        "Cevizli Tel Kadayıf"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "Çarşamba",
+      "lunch": [
+        "Fırın Piliç Baget / Baharatlı Patates",
+        "Makarna Günü",
+        "Ayran",
+        "Meyve"
+      ],
+      "dinner": [
+        "Etli Kuru Fasulye",
+        "Düğün Çorba",
+        "Bulgur Pilavı",
+        "Karışık Turşu"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "Perşembe",
+      "lunch": [
+        "Arnavut Ciğeri / Nohutlu Pirinç Pilavı",
+        "Vitamin Çorba",
+        "Cacık",
+        "Hindistancevizli Baklava"
+      ],
+      "dinner": [
+        "Kıymalı Bezelye",
+        "Rumeli Çorba",
         "Fırın Makarna",
         "Ayran"
       ]
     },
     {
-      "date": "2026-11-19",
-      "weekday": "Perşembe",
+      "date": "2026-12-04",
+      "weekday": "Cuma",
       "lunch": [
-        "Piliç Köfte / Haşlanmış Sebze",
+        "Piliç Tantuni",
         "Kremalı Mantar Çorba",
-        "Zeytinyağlı Barbunya Pilaki",
+        "Peynirli Erişte",
         "Meyve"
       ],
       "dinner": [
+        "Et Döner / Pirinç Pilavı",
+        "Tarhana Çorba",
+        "Cacık",
+        "Krem Şantili Ayva Tatlısı"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": "Cumartesi",
+      "lunch": [
         "Mantı",
         "Mercimek Çorba",
+        "Mercimek Köfte",
+        "Kemalpaşa Tatlısı"
+      ],
+      "dinner": [
+        "Karışık Tahıllı Piliç / Soslu Makarna",
+        "Abant Çorba",
+        "Karışık Salata",
+        "Meyve Suyu"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "Pazar",
+      "lunch": [
+        "Kadınbudu Köfte / Püre",
+        "Naneli Yoğurt Çorba",
+        "Zeytinyağlı Pırasa",
+        "Meyve"
+      ],
+      "dinner": [
+        "Et Haşlama",
+        "Anadolu Çorba",
+        "Yoğurtlu Makarna Salatası",
+        "Şekerpare"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "Pazartesi",
+      "lunch": [
+        "Kıymalı Ispanak / Yoğurt",
+        "Mercimek Çorba",
+        "Patatesli Gül Böreği",
+        "Meyve"
+      ],
+      "dinner": [
+        "Piliç Etli Çardak Kebabı",
+        "Tarhana Çorba",
+        "Peynirli Erişte",
+        "Yoğurt"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "Salı",
+      "lunch": [
+        "Etli Nohut",
+        "Bulgur Pilavı",
+        "Karışık Turşu",
+        "Süt Helva"
+      ],
+      "dinner": [
+        "Etli Çoban Kavurma / İç Pilav",
+        "Sebze Çorba",
+        "Ayran",
+        "Meyve"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "Çarşamba",
+      "lunch": [
+        "Piliç Döner / Pirinç Pilavı",
+        "Tarhana Çorba",
+        "Ayran",
+        "Meyve"
+      ],
+      "dinner": [
+        "İsveç Köfte / Püre",
+        "Kremalı Mantar Çorba",
+        "Salata Günü",
+        "Cevizli Kabak Tatlısı"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "Perşembe",
+      "lunch": [
+        "Fırın Balık",
+        "Ezogelin Çorba",
+        "Mevsim Salata",
+        "Tahin Helva"
+      ],
+      "dinner": [
+        "Etli Karışık Sarma / Yoğurt",
+        "Mercimek Çorba",
+        "Akdeniz Salata",
+        "Tulumba Tatlısı"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "Cuma",
+      "lunch": [
+        "Kadınbudu Köfte / Püre",
+        "Sebze Çorba",
+        "Yoğurtlu Karnabahar Havuç Kızartma",
+        "Meyve"
+      ],
+      "dinner": [
+        "Etli Türlü",
+        "Tutmaç Çorba",
+        "Peynirli Puf Böreği",
+        "Ayran"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "Cumartesi",
+      "lunch": [
+        "Kıymalı Cantık / Havuç Salata",
+        "Mercimek Çorba",
+        "Ayran",
+        "Meyve"
+      ],
+      "dinner": [
+        "Piliç Etli Çoban Kavurma / Küp Patates",
+        "Yayla Çorba",
+        "Zeytinyağlı Barbunya Pilaki",
+        "Krem Şantili Ayva Tatlısı"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "Pazar",
+      "lunch": [
+        "Et Kavurma / Bulgur Pilavı",
+        "Tarhana Çorba",
+        "Ayran",
+        "Peynir Tatlısı"
+      ],
+      "dinner": [
+        "Kıymalı Patates Musakka",
+        "Kremalı Mantar Çorba",
         "Salata Günü",
         "Meyve"
       ]
     },
     {
-      "date": "2026-11-20",
-      "weekday": "Cuma",
+      "date": "2026-12-14",
+      "weekday": "Pazartesi",
       "lunch": [
-        "Kıymalı Kabak Dolma / Yoğurt",
-        "Mantı Çorba",
-        "Mevsim Salata",
-        "Havuç Dilim Baklava"
+        "İzmir Köfte",
+        "Düğün Çorba",
+        "Peynirli Puf Böreği",
+        "Ayran"
       ],
       "dinner": [
-        "Piliç Tantuni",
+        "Piliç Döner / Pirinç Pilavı",
         "Ezogelin Çorba",
-        "Nohutlu Pirinç Pilavı",
-        "Meyve"
+        "Ayran",
+        "Sütlü Tel Kadayıf"
       ]
     },
     {
-      "date": "2026-11-21",
-      "weekday": "Cumartesi",
+      "date": "2026-12-15",
+      "weekday": "Salı",
       "lunch": [
-        "Kıymalı Patlıcan Musakka",
-        "Tavuksuyu Çorba",
-        "Bulgur Pilavı",
+        "Kıymalı Bezelye",
+        "Rumeli Çorba",
+        "Arpa Şehriyeli Pirinç Pilavı",
         "Cacık"
       ],
       "dinner": [
-        "Tas Kebabı",
-        "Sebze Çorba",
-        "Yoğurtlu Karnabahar Havuç Kızartma",
-        "Islak Kek"
+        "Arnavut Ciğeri / Küp Patates",
+        "Şehriye Çorba",
+        "Mevsim Salata",
+        "Cevizli Kabak Tatlısı"
       ]
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-16",
+      "weekday": "Çarşamba",
+      "lunch": [
+        "Karışık Tahıllı Piliç / Makarna",
+        "Mercimek Çorba",
+        "Karışık Salata",
+        "Meyve Suyu"
+      ],
+      "dinner": [
+        "Mantı",
+        "Sebze Çorba",
+        "Çiğ Köfte",
+        "Hindistancevizli Baklava"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Perşembe",
+      "lunch": [
+        "Izgara Köfte / Elma Dilim Patates",
+        "Kremalı Mantar Çorba",
+        "Mevsim Salata",
+        "Aşure"
+      ],
+      "dinner": [
+        "Kıymalı Ispanak Graten",
+        "Tarhana Çorba",
+        "Peynirli Makarna",
+        "Meyve"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "Cuma",
+      "lunch": [
+        "Piliç Topkapı",
+        "Ezogelin Çorba",
+        "Yoğurt",
+        "Meyve"
+      ],
+      "dinner": [
+        "Etli Çoban Kavurma / Küp Patates",
+        "Abant Çorba",
+        "Piyaz",
+        "Krem Şantili Ayva Tatlısı"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "Cumartesi",
+      "lunch": [
+        "Terbiyeli Köfte",
+        "Ispanaklı Gül Böreği",
+        "Ayran",
+        "Cevizli Kabak Tatlısı"
+      ],
+      "dinner": [
+        "Etli Kuru Fasulye",
+        "Vitamin Çorba",
+        "Arpa Şehriyeli Pirinç Pilavı",
+        "Karışık Turşu"
+      ]
+    },
+    {
+      "date": "2026-12-20",
       "weekday": "Pazar",
       "lunch": [
-        "Kaşarlı Piliç Pane / Parmak Patates",
-        "Şehriye Çorba",
-        "Zeytinyağlı Taze Fasulye",
-        "Fırın Sütlaç"
+        "Et Haşlama",
+        "Mantı Çorba",
+        "Çiğ Köfte Günü",
+        "Meyve"
       ],
       "dinner": [
-        "Izgara Köfte / Soslu Makarna",
-        "Abant Çorba",
-        "Ayran",
-        "Meyve"
+        "Piliç Şinitzel / Parmak Patates",
+        "Köylü Çorba",
+        "Zeytinyağlı Pırasa",
+        "Kemalpaşa Tatlısı"
       ]
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-12-21",
       "weekday": "Pazartesi",
       "lunch": [
-        "Mengen Musakka",
-        "Mercimek Çorba",
-        "Arpa Şehriyeli Nohutlu Pirinç Pilavı",
-        "Meyve"
-      ],
-      "dinner": [
-        "Kıymalı Bezelye",
-        "Düğün Çorba",
-        "Cevizli Erişte",
-        "Yoğurt"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "weekday": "Salı",
-      "lunch": [
-        "Etli Nohut",
-        "Bulgur Pilavı",
-        "Yoğurt",
+        "Piliç Döner Pirinç Pilavı",
+        "Sebze Çorba",
+        "Akdeniz Salata",
         "Süt Helva"
       ],
       "dinner": [
-        "Kıymalı Pide / Maydanozlu Havuç Salata",
+        "İsveç Köfte / Püre",
         "Tarhana Çorba",
-        "Ayran",
-        "Saray Sarma"
+        "Karışık Salata",
+        "Meyve"
       ]
     },
     {
-      "date": "2026-11-25",
-      "weekday": "Çarşamba",
+      "date": "2026-12-22",
+      "weekday": "Salı",
       "lunch": [
-        "Balık Tava",
-        "Dereotlu Kabak Çorba",
-        "Mevsim Salata",
-        "İrmik Helva"
+        "Haşlama Et",
+        "Mantı Çorba",
+        "Peynirli Puf Böreği",
+        "Ayran"
       ],
       "dinner": [
-        "Patlıcan Musakka",
-        "Tavuksuyu Çorba",
-        "Pirinç Pilavı",
-        "Cacık"
+        "Piliç Pirzola / İç Pilav",
+        "Naneli Yoğurt Çorba",
+        "Yoğurt",
+        "Burma Baklava"
       ]
     },
     {
-      "date": "2026-11-26",
-      "weekday": "Perşembe",
+      "date": "2026-12-23",
+      "weekday": "Çarşamba",
       "lunch": [
-        "Karışık Tahıllı Piliç / Soslu Makarna",
-        "Tarhana Çorba",
-        "Salata",
+        "Kıymalı Sebze Graten",
+        "Düğün Çorba",
+        "Cevizli Erişte",
         "Meyve"
       ],
       "dinner": [
-        "Macar Gulaş",
-        "Mantı Çorba",
-        "Peynirli Su Böreği",
+        "Aynalı Kebap",
+        "Kremalı Mantar Çorba",
+        "Bulgur Pilavı",
+        "Meyve Suyu"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "Perşembe",
+      "lunch": [
+        "Kaşarlı Piliç Pane / Patates",
+        "Tarhana Çorba",
+        "Karışık Salata",
+        "Krem Şantili Ayva Tatlısı"
+      ],
+      "dinner": [
+        "Kıymalı Ispanak / Yoğurt",
+        "Mercimek Çorba",
+        "Patatesli Gül Böreği",
         "Ayran"
       ]
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-12-25",
       "weekday": "Cuma",
       "lunch": [
-        "Et Döner / Pirinç Pilavı",
-        "Ezogelin Çorba",
-        "Ayran",
-        "Halka Tatlısı"
-      ],
-      "dinner": [
-        "Piliç Etli Aynalı Kebap",
-        "Mercimek Çorba",
-        "Bulgur Pilavı",
-        "Meyve"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "weekday": "Cumartesi",
-      "lunch": [
-        "Haşlama Et",
-        "Sebze Çorba",
-        "Spagetti Napoliten",
-        "Yoğurt"
-      ],
-      "dinner": [
-        "Etli Taze Fasulye",
-        "Cevizli Erişte",
-        "Ayran",
-        "Hindistancevizli Sütlü Baklava"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "weekday": "Pazar",
-      "lunch": [
-        "Kıymalı Bezelye",
-        "Tutmaç Çorba",
-        "Peynirli Puf Böreği",
-        "Meyve Suyu"
-      ],
-      "dinner": [
-        "Piliç Döner / Pirinç Pilavı",
-        "Tarhana Çorba",
-        "Ayran",
-        "Meyve"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "weekday": "Pazartesi",
-      "lunch": [
-        "Etli Çoban Kavurma / Bulgur Pilavı",
-        "Mantı Çorba",
-        "Yoğurt",
+        "Kıymalı Kuru Fasulye",
+        "Pirinç Pilavı",
+        "Karışık Turşu",
         "Cevizli Kabak Tatlısı"
       ],
       "dinner": [
-        "Kıymalı Patates Musakka",
-        "Ezogelin Çorba",
-        "Ispanak Borani",
+        "Pideli Köfte",
+        "Tavuksuyu Çorba",
+        "Mevsim Salata",
         "Aşure"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": "Cumartesi",
+      "lunch": [
+        "Piliç Etli Aynalı Kebap",
+        "Kremalı Mantar Çorba",
+        "Bulgur Pilavı",
+        "Meyve"
+      ],
+      "dinner": [
+        "Fırın Balık",
+        "Dereotlu Kabak Çorba",
+        "Akdeniz Salata",
+        "Tahin Helva"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": "Pazar",
+      "lunch": [
+        "Mantı",
+        "Ezogelin Çorba",
+        "Salata Günü",
+        "Meyve Suyu"
+      ],
+      "dinner": [
+        "Karışık Izgara / Elma Dilim Patates",
+        "Düğün Çorba",
+        "Tel Şehriyeli Pirinç Pilavı",
+        "Ayran"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "weekday": "Pazartesi",
+      "lunch": [
+        "Ciğer Tava / Küp Patates",
+        "Mercimek Çorba",
+        "Karışık Salata",
+        "Meyve"
+      ],
+      "dinner": [
+        "Kıymalı Patates Musakka",
+        "Naneli Yoğurt Çorba",
+        "Çiğ Köfte Günü",
+        "Ayran"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "weekday": "Salı",
+      "lunch": [
+        "Piliç Topkapı",
+        "Tarhana Çorba",
+        "Zeytinyağlı Pırasa",
+        "Yoğurt"
+      ],
+      "dinner": [
+        "Et Sote / Püre",
+        "Peskutan Çorba",
+        "Yoğurtlu Karnabahar Havuç Kızartma",
+        "Profiterol"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "Çarşamba",
+      "lunch": [
+        "İsveç Köfte / Püre",
+        "Mantı Çorba",
+        "Akdeniz Salata",
+        "Halka Tatlısı"
+      ],
+      "dinner": [
+        "Etli Nohut",
+        "Sebze Çorba",
+        "Bulgur Pilavı",
+        "Yoğurt"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "Perşembe",
+      "lunch": [
+        "Karışık Tahıllı Piliç / Soslu Makarna",
+        "Ezogelin Çorba",
+        "Salata Günü",
+        "Hindistancevizli Baklava"
+      ],
+      "dinner": [
+        "Et Kavurma / Pirinç Pilavı",
+        "Mercimek Çorba",
+        "Ayran",
+        "Tahinli Cevizli Kabak Tatlısı"
       ]
     }
   ]
