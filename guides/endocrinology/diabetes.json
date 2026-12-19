@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "id": "diabetes",
+  "title": "Diyabet",
+  "specialty": "Endocrinology",
+  "lastUpdated": "2026-12-19",
+  "overview": "ADA Standards of Care 2026’dan 2027’ye geçişte diyabet yönetimindeki klinik açıdan önemli değişiklikler. İçerik ADA 2027 Summary of Revisions belgesine dayanır; öneri numaraları ADA 2027’ye aittir. Önceki öneri metni özet belgede verilmediğinde bu durum ayrıca belirtilmiştir.",
+  "sources": [
+    {
+      "id": "ada_soc_2026",
+      "name": "Standards of Care in Diabetes—2026",
+      "organization": "American Diabetes Association",
+      "year": 2026,
+      "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+      "version": "Diabetes Care 2026;49(Suppl. 1)"
+    },
+    {
+      "id": "ada_soc_2027",
+      "name": "Standards of Care in Diabetes—2027",
+      "organization": "American Diabetes Association",
+      "year": 2027,
+      "url": "https://diabetesjournals.org/care/issue/50/Supplement_1",
+      "version": "Diabetes Care 2027;50(Suppl. 1)"
+    },
+    {
+      "id": "ada_soc_2027_revisions",
+      "name": "Summary of Revisions: Standards of Care in Diabetes—2027",
+      "organization": "American Diabetes Association",
+      "year": 2027,
+      "url": "https://doi.org/10.2337/dc27-SREV",
+      "version": "Diabetes Care 2027;50(Suppl. 1):S6–S11"
+    }
+  ],
+  "updates": [
+    {
+      "id": "ada27_bp_two_drug_threshold",
+      "title": "İki antihipertansifle başlama eşiği 140/90 mmHg’ye indi",
+      "summary": "Öneri 10.7’de iki antihipertansif ajanın hemen başlanacağı kan basıncı eşiği düşürüldü.",
+      "oldRecommendation": "ADA 2026’da iki antihipertansif ajanla hemen başlama eşiği ≥150/90 mmHg idi.",
+      "newRecommendation": "ADA 2027’de iki antihipertansif ajanla hemen başlama eşiği ≥140/90 mmHg’dir.",
+      "whatChanged": "Kombinasyon tedavisine geçiş eşiği 150/90’dan 140/90 mmHg’ye çekildi.",
+      "clinicalImpact": "Diyabetli hipertansif hastaların daha büyük bir kısmında tedaviye ilk aşamada iki ilaçla başlanması gündeme gelir.",
+      "changeType": "modifiedThreshold",
+      "importance": "practiceChanging",
+      "evidenceLevel": "ADA 2027, Öneri 10.7",
+      "tags": [
+        "hipertansiyon",
+        "kan basıncı",
+        "kombinasyon tedavisi"
+      ],
+      "sourceIds": [
+        "ada_soc_2026",
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_ckd_bp_goal",
+      "title": "KBH’de kan basıncı hedefi: <130/80, mümkünse sistolik <120 mmHg",
+      "summary": "Öneri 11.9, diyabet ve KBH’de kan basıncı hedefini yeniden tanımladı.",
+      "oldRecommendation": "ADA 2026’daki ifade özet belgede verilmiyor.",
+      "newRecommendation": "Diyabet ve KBH’de kan basıncı hedefi <130/80 mmHg’dir; güvenle ulaşılabiliyorsa sistolik <120 mmHg hedefi teşvik edilir.",
+      "whatChanged": "Güvenle ulaşılabildiğinde sistolik <120 mmHg hedefi öneriye eklendi.",
+      "clinicalImpact": "Tolere eden KBH hastalarında daha sıkı sistolik kontrol hedeflenebilir; hipotansiyon ve böbrek fonksiyonu izlenmelidir.",
+      "changeType": "modifiedThreshold",
+      "importance": "high",
+      "evidenceLevel": "ADA 2027, Öneri 11.9",
+      "tags": [
+        "KBH",
+        "kan basıncı",
+        "hedef"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_sglt2_ckd_primary_prevention",
+      "title": "SGLT2 inhibitörleri KBH’nin primer önlenmesinde",
+      "summary": "Yeni öneri 11.5, KBH gelişmeden önce SGLT2 inhibitörü kullanımını destekliyor.",
+      "oldRecommendation": "ADA 2026’da KBH’nin primer önlenmesine yönelik ayrı bir SGLT2 inhibitörü önerisi yoktu.",
+      "newRecommendation": "ASKVH’si olan veya ASKVH riski taşıyan tip 2 diyabetlilerde KBH’nin primer önlenmesi için SGLT2 inhibitörleri düşünülebilir.",
+      "whatChanged": "SGLT2 inhibitörlerinin böbrek koruyucu kullanımı, yerleşik KBH’den önceki döneme genişletildi.",
+      "clinicalImpact": "KV riski yüksek tip 2 diyabetlilerde, böbrek hastalığı ortaya çıkmadan SGLT2 inhibitörü başlanması değerlendirilebilir.",
+      "changeType": "newRecommendation",
+      "importance": "practiceChanging",
+      "evidenceLevel": "ADA 2027, Öneri 11.5",
+      "tags": [
+        "SGLT2",
+        "KBH",
+        "primer önleme",
+        "ASKVH"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_ras_egfr_decline",
+      "title": "eGFR’de ≤%30 düşüşte RAS blokajına devam",
+      "summary": "Öneri 11.10c, RAS blokajı sonrası eGFR düşüşünde tedaviye devam edilmesini netleştirdi.",
+      "oldRecommendation": "ADA 2026’daki ifade özet belgede verilmiyor.",
+      "newRecommendation": "Volüm kaybı yoksa, eGFR’deki ≤%30’luk düşüşte renin-anjiyotensin sistemi blokajına devam edilir.",
+      "whatChanged": "RAS blokajının sürdürülmesi için eGFR düşüş sınırı ve volüm kaybı koşulu açıkça belirtildi.",
+      "clinicalImpact": "ACEİ/ARB başlandıktan sonra beklenen sınırlı eGFR düşüşü nedeniyle tedavinin gereksiz kesilmesi önlenir.",
+      "changeType": "modifiedThreshold",
+      "importance": "high",
+      "evidenceLevel": "ADA 2027, Öneri 11.10c",
+      "tags": [
+        "RAS blokajı",
+        "ACEİ",
+        "ARB",
+        "eGFR"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "ward",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_cgm_aid_ckd",
+      "title": "KBH ve diyalizde CGM ve AID erişimi",
+      "summary": "Yeni öneriler 7.12 ve 11.8, KBH’li diyabetlilerde CGM ve otomatik insülin verme (AID) sistemlerini ele alıyor.",
+      "oldRecommendation": "ADA 2026’da KBH ve diyalizdeki CGM/AID kullanımına yönelik ayrı bir öneri yoktu.",
+      "newRecommendation": "Diyalizdekiler dahil diyabet ve KBH olan kişilerin, glisemik sonuçları ve yaşam kalitesini iyileştirmek için CGM ve AID sistemlerine erişimi desteklenir.",
+      "whatChanged": "KBH ve diyaliz, diyabet teknolojisi önerilerine ayrı bir grup olarak eklendi.",
+      "clinicalImpact": "KBH ve diyaliz hastalarında CGM ve AID kullanımı artık ADA önerisiyle destekleniyor.",
+      "changeType": "newRecommendation",
+      "importance": "high",
+      "evidenceLevel": "ADA 2027, Öneri 7.12 ve 11.8",
+      "tags": [
+        "CGM",
+        "AID",
+        "KBH",
+        "diyaliz"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "ward"
+      ],
+      "examRelevant": false
+    },
+    {
+      "id": "ada27_cgm_at_onset",
+      "title": "CGM tanı anından itibaren ve tedavi türünden bağımsız öneriliyor",
+      "summary": "Diyabet teknolojisi bölümünde CGM endikasyonu genişletildi.",
+      "oldRecommendation": "ADA 2026’daki ifade özet belgede verilmiyor.",
+      "newRecommendation": "CGM; insülin tedavisi alan ve herhangi bir diyabet tedavisi alan kişilerde tanı anından itibaren önerilir. Cihaz seçimi kişinin koşullarına, tercihlerine ve ihtiyaçlarına göre bireyselleştirilir.",
+      "whatChanged": "CGM önerisi tanı anına ve insülin dışı tedavi alanlara genişletildi; insülin kullanmayan tip 2 diyabette CGM’yi destekleyen kanıtlar metne eklendi.",
+      "clinicalImpact": "İnsülin kullanmayan tip 2 diyabetlilerde de CGM, tanıdan itibaren seçenek olarak sunulabilir.",
+      "changeType": "expandedIndication",
+      "importance": "practiceChanging",
+      "evidenceLevel": "ADA 2027, Bölüm 7",
+      "tags": [
+        "CGM",
+        "diyabet teknolojisi",
+        "tip 2 diyabet"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_a1c_alternatives_gmi",
+      "title": "A1C’ye alternatifler: glike albümin ve GMI",
+      "summary": "Öneri 6.1 genişletildi ve yeni öneri 6.3 ile GMI, A1C yerine kullanılabilir hale geldi.",
+      "oldRecommendation": "ADA 2026’da A1C’ye alternatif olarak yalnızca fruktozamin ve CGM metrikleri anılıyordu.",
+      "newRecommendation": "A1C’ye alternatif gerektiğinde glike albümin, fruktozamin veya CGM metrikleri kullanılabilir. A1C yoksa veya güvenilir değilse, CGM’den türetilen GMI; TIR ve ortalama glukozla birlikte A1C yerine kullanılabilir.",
+      "whatChanged": "Glike albümin alternatifler arasına eklendi. GMI, TIR ve ortalama glukozla birlikte kullanılmak koşuluyla A1C yerine geçebilecek bir ölçüt olarak tanımlandı.",
+      "clinicalImpact": "A1C’nin bulunmadığı veya güvenilir olmadığı durumlarda glisemik izlem için tanımlı bir alternatif var. Yanıltıcı yüksek veya düşük A1C nedenleri yeni Şekil 6.1’de özetleniyor.",
+      "changeType": "newRecommendation",
+      "importance": "high",
+      "evidenceLevel": "ADA 2027, Öneri 6.1 ve 6.3",
+      "tags": [
+        "A1C",
+        "GMI",
+        "glike albümin",
+        "fruktozamin",
+        "TIR"
+      ],
+      "sourceIds": [
+        "ada_soc_2026",
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_aid_preferred",
+      "title": "AID: tip 1 diyabetli erişkinlerde tercih edilen insülin verme yöntemi",
+      "summary": "Öneri 9.1 ve 9.27a–b ile AID’nin yeri genişletildi.",
+      "oldRecommendation": "ADA 2026’daki ifade özet belgede verilmiyor.",
+      "newRecommendation": "Tip 1 diyabetli erişkinlerde tercih edilen insülin verme yöntemi AID’dir; sistem seçimi bireyselleştirilir. İnsülin eksikliği olan diyabette AID tercih edilir. Bazal insülin kullanıp glisemik hedefe ulaşamayan seçilmiş tip 2 diyabetli erişkinlerde AID düşünülebilir.",
+      "whatChanged": "AID, tip 1 diyabette tercih edilen yöntem olarak tanımlandı ve seçilmiş tip 2 diyabetlilere genişletildi.",
+      "clinicalImpact": "Tip 1 diyabette AID’ye yönlendirme varsayılan yaklaşım haline geliyor; bazal insülinle hedefe ulaşamayan tip 2 diyabetliler de aday olabilir.",
+      "changeType": "expandedIndication",
+      "importance": "practiceChanging",
+      "evidenceLevel": "ADA 2027, Öneri 9.1 ve 9.27a–b",
+      "tags": [
+        "AID",
+        "insülin pompası",
+        "tip 1 diyabet",
+        "tip 2 diyabet"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_early_sglt2_glp1",
+      "title": "Tip 2 diyabette SGLT2 inhibitörü ve GLP-1 RA temelli tedaviye daha erken başlama",
+      "summary": "Öneri 9.5–9.8 mutlak kardiyovasküler ve böbrek riskini, karaciğer komorbiditelerini ve erken tedaviyi içerecek şekilde güncellendi.",
+      "oldRecommendation": "ADA 2026’daki ifade özet belgede verilmiyor.",
+      "newRecommendation": "Tip 2 diyabette tedavi seçimi mutlak kardiyovasküler ve böbrek riski ile karaciğer komorbiditeleri dikkate alınarak yapılır; SGLT2 inhibitörleri ve GLP-1 RA temelli tedaviler daha erken kullanılır. Öneri 10.42, yerleşik ASKVH, çoklu ASKVH risk faktörü veya KBH olan tip 2 diyabetlilerde KV yararı kanıtlanmış bu ajanların kullanımını tek öneride topladı.",
+      "whatChanged": "Tedavi seçimine mutlak risk ve karaciğer hastalığı eklendi; SGLT2 inhibitörü ve GLP-1 RA temelli tedavilerin erken kullanımı vurgulandı (yeni Şekil 9.5).",
+      "clinicalImpact": "Kardiyovasküler, böbrek veya karaciğer riski olan tip 2 diyabetlilerde bu ajanlar tedavinin erken aşamasında düşünülmelidir.",
+      "changeType": "modifiedThreshold",
+      "importance": "practiceChanging",
+      "evidenceLevel": "ADA 2027, Öneri 9.5–9.8 ve 10.42",
+      "tags": [
+        "SGLT2",
+        "GLP-1 RA",
+        "KKM",
+        "tip 2 diyabet"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_lipid_monitoring_apob_lpa",
+      "title": "Lipid izlemi, apoB ve Lp(a)",
+      "summary": "Öneri 10.16–10.18 lipid izlem aralığını ve yeni belirteçleri tanımladı.",
+      "oldRecommendation": "ADA 2026’daki ifade özet belgede verilmiyor.",
+      "newRecommendation": "Lipid düzeyleri 6–12 ayda bir izlenir. Lipid düşürücü tedavinin yoğunlaştırılmasına apolipoprotein B ile karar verilmesi düşünülür. ASKVH risk değerlendirmesi için lipoprotein(a) en az bir kez ölçülür.",
+      "whatChanged": "6–12 aylık izlem aralığı, tedaviyi yoğunlaştırmada apoB ve en az bir kez Lp(a) ölçümü eklendi.",
+      "clinicalImpact": "Rutin değerlendirmeye en az bir kez Lp(a) ölçümü eklenmeli; LDL hedefe yakın olsa da apoB yüksekse tedavi yoğunlaştırılabilir.",
+      "changeType": "newRecommendation",
+      "importance": "high",
+      "evidenceLevel": "ADA 2027, Öneri 10.16–10.18",
+      "tags": [
+        "lipid",
+        "apoB",
+        "Lp(a)",
+        "dislipidemi"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_prevent_statin_goals",
+      "title": "Primer koruma statin tedavisinde PREVENT ve LDL/non-HDL/apoB hedefleri",
+      "summary": "Öneri 10.19–10.21 büyük ölçüde yeniden yazıldı.",
+      "oldRecommendation": "ADA 2026’daki ifade özet belgede verilmiyor.",
+      "newRecommendation": "Primer korumada statin kararı yaş, diyabete özgü risk artırıcılar ve PREVENT risk skoru ile verilir. LDL kolesterol, non-HDL kolesterol ve apoB için tedavi hedefleri tanımlanır. Hedefe ulaşılamazsa veya statin intoleransı varsa ezetimib ya da PCSK9 monoklonal antikoru daha geniş kullanılır.",
+      "whatChanged": "PREVENT risk denklemleri risk değerlendirmesine girdi; LDL’nin yanında non-HDL ve apoB hedefleri eklendi; ezetimib ve PCSK9 monoklonal antikor kullanımı genişledi. Lipid şekilleri 2026 ACC/AHA ve ortak dernekler dislipidemi kılavuzuyla uyumlu hale getirildi.",
+      "clinicalImpact": "Primer korumada statin yoğunluğu ve ek tedavi kararları, PREVENT skoru ve çoklu lipid hedefleri üzerinden verilir.",
+      "changeType": "modifiedThreshold",
+      "importance": "practiceChanging",
+      "evidenceLevel": "ADA 2027, Öneri 10.19–10.21",
+      "tags": [
+        "statin",
+        "PREVENT",
+        "LDL",
+        "non-HDL",
+        "apoB",
+        "PCSK9",
+        "ezetimib"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_cac_score",
+      "title": "Koroner arter kalsiyum skoru ve lipid tedavisi",
+      "summary": "Subklinik KVH ve koroner kalsiyum skorlaması için yeni alt bölüm ve öneriler eklendi.",
+      "oldRecommendation": "ADA 2026’da koroner kalsiyum skoruna ilişkin bu öneriler yoktu.",
+      "newRecommendation": "Koroner kalsiyum skorunun sıfır olması, LDL düşürücü tedaviyi ertelemek için kullanılmamalıdır. Yüksek kalsiyum skoru veya kardiyak olmayan BT’de rastlantısal orta-ağır kalsifikasyon, daha yoğun lipid düşürmeyi ve daha düşük LDL hedeflerini destekleyebilir.",
+      "whatChanged": "Diyabette kalsiyum skoru sıfırın güvence olarak kullanılmaması ve rastlantısal BT bulgusunun tedaviye katkısı netleştirildi.",
+      "clinicalImpact": "Diyabetli hastada kalsiyum skoru sıfır diye statin ertelenmez; başka nedenle çekilen BT’deki kalsifikasyon tedaviyi yoğunlaştırma gerekçesi olabilir.",
+      "changeType": "newRecommendation",
+      "importance": "important",
+      "evidenceLevel": "ADA 2027, Bölüm 10",
+      "tags": [
+        "koroner kalsiyum skoru",
+        "BT",
+        "LDL"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient"
+      ],
+      "examRelevant": false
+    },
+    {
+      "id": "ada27_hf_screening",
+      "title": "Kalp yetersizliği taramasında PREVENT-HF ve hs-troponin",
+      "summary": "Asemptomatik kalp yetersizliği tarama önerileri güncellendi.",
+      "oldRecommendation": "ADA 2026’daki ifade özet belgede verilmiyor.",
+      "newRecommendation": "Seçilmiş diyabetli erişkinlerde ilk tarama adımı olarak PREVENT-HF risk skoru ≥%5 kullanılır. BNP veya NT-proBNP’ye ek olarak yüksek duyarlıklı kardiyak troponin de kullanılabilir.",
+      "whatChanged": "Taramaya PREVENT-HF ≥%5 eşiği ve hs-troponin eklendi.",
+      "clinicalImpact": "Asemptomatik kalp yetersizliği taraması, risk skoru ve biyobelirteçlerle daha yapılandırılmış hale geldi.",
+      "changeType": "modifiedThreshold",
+      "importance": "important",
+      "evidenceLevel": "ADA 2027, Bölüm 10",
+      "tags": [
+        "kalp yetersizliği",
+        "PREVENT-HF",
+        "NT-proBNP",
+        "troponin"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient"
+      ],
+      "examRelevant": false
+    },
+    {
+      "id": "ada27_obesity_goals",
+      "title": "Obezitede başlangıç kilo kaybı hedefi %5–7 ve GLP-1 RA temelli tedavi önceliği",
+      "summary": "Öneri 8.5, 8.18 ve 8.29 güncellendi.",
+      "oldRecommendation": "ADA 2026’da GLP-1 RA temelli tedavilerin tercih gerekçesi “kilodan bağımsız yararlar” olarak ifade ediliyordu ve Asyalı Amerikalılar için ayrı bir BKİ eşiği vardı.",
+      "newRecommendation": "Başlangıç kilo kaybı hedefi bazal ağırlığın %5–7’sidir. Kardiyo-renal-metabolik yararları nedeniyle tercih edilen farmakoterapi GLP-1 RA temelli tedavilerdir. BKİ 27–30 kg/m² olanlarda GLP-1 RA temelli tedavi düşünülmelidir.",
+      "whatChanged": "%5–7 başlangıç hedefi tanımlandı; GLP-1 RA temelli tedavilerin önceliği kardiyo-renal-metabolik yararlara dayandırıldı; Asyalı Amerikalılara özgü BKİ eşiği kaldırıldı.",
+      "clinicalImpact": "BKİ 27–30 kg/m² aralığındaki diyabetlilerde GLP-1 RA temelli tedavi açıkça gündeme alınmalıdır.",
+      "changeType": "expandedIndication",
+      "importance": "high",
+      "evidenceLevel": "ADA 2027, Öneri 8.5, 8.18 ve 8.29",
+      "tags": [
+        "obezite",
+        "GLP-1 RA",
+        "kilo kaybı",
+        "BKİ"
+      ],
+      "sourceIds": [
+        "ada_soc_2026",
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_mash",
+      "title": "MASH: FIB-4 ≥1,0’da ileri değerlendirme, resmetirom ve sirozda statin",
+      "summary": "Öneri 4.23, 4.27b ve 4.32b güncellendi; 4.28 ve 4.29 eklendi.",
+      "oldRecommendation": "ADA 2026’da resmetirom ve MASH tedavi yanıtının izlenmesine yönelik öneri yoktu. Diğer önerilerin 2026 ifadesi özet belgede verilmiyor.",
+      "newRecommendation": "Tip 2 diyabet ve obezitesi olup FIB-4 ≥1,0 olanlarda geçici elastografi ile karaciğer sertliği ölçümü, yoksa ELF testi ile ek risk sınıflaması düşünülür. Noninvaziv testlerle F2–F3 fibrozu olan tip 2 diyabetlilerde MASH tedavisinde resmetirom düşünülebilir. Biyopsiyle kanıtlanmış MASH veya yüksek fibroz riski olan tip 2 diyabetlilerde pioglitazon, GLP-1 RA ve/veya SGLT2 inhibitörü ile kombine edilebilir. Kompanse MASLD sirozunda statin güvenlidir ve endikasyon varsa sürdürülür; dekompanse sirozda kesilir.",
+      "whatChanged": "İleri değerlendirme için FIB-4 ≥1,0 eşiği, resmetirom (F2–F3), tedavi yanıtının izlenmesi ve sirozun evresine göre statin kararı eklendi.",
+      "clinicalImpact": "Tip 2 diyabet ve obezitesi olup FIB-4 ≥1,0 olan hastalarda elastografi veya ELF ile ek değerlendirme düşünülmeli; kompanse sirozda statin endikasyon varsa sürdürülmelidir.",
+      "changeType": "newRecommendation",
+      "importance": "high",
+      "evidenceLevel": "ADA 2027, Öneri 4.23, 4.27b, 4.28, 4.29 ve 4.32b",
+      "tags": [
+        "MASH",
+        "MASLD",
+        "FIB-4",
+        "resmetirom",
+        "siroz",
+        "statin"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_pioglitazone_stroke_removed",
+      "title": "İnme sonrası pioglitazon önerisi kaldırıldı",
+      "summary": "ADA 2026’daki öneri 3.13, 2027’de kaldırıldı.",
+      "oldRecommendation": "ADA 2026 öneri 3.13, inme öyküsü ile insülin direnci ve prediyabet kanıtı olanlarda inme veya MI riskini azaltmak için pioglitazon kullanımını ele alıyordu.",
+      "newRecommendation": "ADA 2027’de bu öneri yer almıyor.",
+      "whatChanged": "İnme sonrası prediyabette pioglitazon önerisi çıkarıldı.",
+      "clinicalImpact": "ADA 2027 artık inme öyküsü olan prediyabetlilerde pioglitazonu bu amaçla önermiyor.",
+      "changeType": "removedRecommendation",
+      "importance": "moderate",
+      "evidenceLevel": "ADA 2027, Bölüm 3",
+      "tags": [
+        "pioglitazon",
+        "inme",
+        "prediyabet"
+      ],
+      "sourceIds": [
+        "ada_soc_2026",
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_malnutrition_related_diabetes",
+      "title": "Malnütrisyona bağlı diyabet ayrı bir tip olarak tanındı",
+      "summary": "Yeni öneri 2.26 ile malnütrisyona bağlı diyabet tanımlandı.",
+      "oldRecommendation": "ADA 2026 sınıflamasında malnütrisyona bağlı diyabet ayrı bir tip olarak yer almıyordu.",
+      "newRecommendation": "Malnütrisyona bağlı diyabet ayrı bir antitedir. Erken yaşamda süregen yetersiz beslenmeye maruz kalmış genç ve zayıf kişilerde görülür; belirgin hiperglisemiye karşın ketoasidoza dirençlidir ve sıklıkla tip 1 ya da tip 2 diyabet olarak yanlış tanı alır.",
+      "whatChanged": "Sınıflamaya yeni bir diyabet tipi eklendi.",
+      "clinicalImpact": "Ketoasidoz gelişmeyen, zayıf ve ağır hiperglisemili genç hastada, özellikle düşük gelirli ülke kökeni veya gıda güvencesizliği öyküsü varsa bu tanı akla gelmelidir.",
+      "changeType": "newRecommendation",
+      "importance": "moderate",
+      "evidenceLevel": "ADA 2027, Öneri 2.26",
+      "tags": [
+        "sınıflama",
+        "malnütrisyon",
+        "atipik diyabet"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_retinopathy_screening",
+      "title": "Retinopati yoksa ve glisemi hedefteyse 2 yılda bir tarama",
+      "summary": "Öneri 12.5b ve 12.10 güncellendi.",
+      "oldRecommendation": "ADA 2026’da anti-VEGF tedavisi ayrı bir alternatif öneri olarak yer alıyordu. Tarama aralığının 2026 ifadesi özet belgede verilmiyor.",
+      "newRecommendation": "Gebe olmayan, retinopatisi olmayan ve glisemik göstergeleri hedefte olan kişilerde 2 yılda bir tarama uygun olabilir. Yüksek riskli proliferatif ve bazı ağır nonproliferatif retinopatide panretinal lazer fotokoagülasyon ve intravitreal anti-VEGF tedavi birlikte endike seçenekler olarak sayılır.",
+      "whatChanged": "Düşük riskli grupta 2 yıllık tarama aralığı tanımlandı; anti-VEGF, lazerle eşdeğer bir seçenek olarak tek öneride birleştirildi.",
+      "clinicalImpact": "Düşük riskli hastalarda göz muayenesi sıklığı azaltılabilir.",
+      "changeType": "modifiedThreshold",
+      "importance": "important",
+      "evidenceLevel": "ADA 2027, Öneri 12.5b ve 12.10",
+      "tags": [
+        "retinopati",
+        "tarama",
+        "anti-VEGF"
+      ],
+      "sourceIds": [
+        "ada_soc_2026",
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_hospital_low_glucose",
+      "title": "Hastanede kan şekeri <100 mg/dL olduğunda tedavi değişikliği düşünülmeli",
+      "summary": "Öneri 16.13 güncellendi.",
+      "oldRecommendation": "ADA 2026’daki eşik özet belgede verilmiyor.",
+      "newRecommendation": "Yatan hastada <100 mg/dL (<5,6 mmol/L) kan şekeri değeri kaydedildiğinde tedavi değişikliği düşünülür.",
+      "whatChanged": "Hipoglisemiye gidişi önlemek için tedavi değişikliği daha erken bir glukoz değerinde gündeme geliyor.",
+      "clinicalImpact": "Serviste 100 mg/dL’nin altındaki değerler, insülin dozlarının gözden geçirilmesi için tetikleyici olarak kullanılmalıdır.",
+      "changeType": "modifiedThreshold",
+      "importance": "high",
+      "evidenceLevel": "ADA 2027, Öneri 16.13",
+      "tags": [
+        "hastane",
+        "hipoglisemi",
+        "insülin"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "ward",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_older_adults_protein",
+      "title": "Yaşlılarda protein alımı 0,8–1,2 g/kg/gün",
+      "summary": "Öneri 13.11a güncellendi.",
+      "oldRecommendation": "ADA 2026’da yaşlı diyabetlilerde önerilen protein alımı 0,8 g/kg/gün idi.",
+      "newRecommendation": "Yaşlı diyabetlilerde önerilen protein alımı 0,8–1,2 g/kg/gündür.",
+      "whatChanged": "Önerilen protein alımının üst sınırı 1,2 g/kg/gün’e çıkarıldı.",
+      "clinicalImpact": "Yaşlı diyabetlilerde beslenme planlanırken protein hedefi 0,8–1,2 g/kg/gün aralığında belirlenebilir.",
+      "changeType": "modifiedThreshold",
+      "importance": "moderate",
+      "evidenceLevel": "ADA 2027, Öneri 13.11a",
+      "tags": [
+        "yaşlı",
+        "protein",
+        "beslenme"
+      ],
+      "sourceIds": [
+        "ada_soc_2026",
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_pregnancy_metformin_gdm",
+      "title": "Gebelik: metformin ilk trimester sonunda kesilmeli, GDM taraması güncellendi",
+      "summary": "Yeni öneri 15.20 eklendi, öneri 2.32 ve 2.33 değiştirildi.",
+      "oldRecommendation": "ADA 2026’da gebelikte metforminin ne zaman kesileceğine yönelik ayrı bir öneri yoktu. Erken gebelik taramasının 2026 ifadesi özet belgede verilmiyor.",
+      "newRecommendation": "Gebelik öncesi kullanılan metformin erken gebelikte sürdürülürse ilk trimester sonuna kadar kesilmelidir. Erken gebelikte açlık glukozu 110–125 mg/dL (6,1–6,9 mmol/L) veya A1C %5,9–6,4 (41–47 mmol/mol) nedeniyle insülin başlananlarda 24–28. haftada yeniden GDM taraması yapılmaz. Erken gebelik taramasında aşikâr diyabet eşiğinin altında hafif hiperglisemisi olanlara ileride GDM gelişme riski anlatılmalıdır.",
+      "whatChanged": "Metforminin kesilme zamanı tanımlandı; erken insülin başlananlarda 24–28. hafta taraması kaldırıldı; hafif erken hiperglisemide danışmanlık eklendi.",
+      "clinicalImpact": "Metforminle gebe kalan diyabetlilerde ilk trimester sonunda ilacın kesilmesi planlanmalıdır.",
+      "changeType": "newRecommendation",
+      "importance": "high",
+      "evidenceLevel": "ADA 2027, Öneri 2.32, 2.33 ve 15.20",
+      "tags": [
+        "gebelik",
+        "metformin",
+        "GDM",
+        "tarama"
+      ],
+      "sourceIds": [
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "exam"
+      ],
+      "examRelevant": true
+    },
+    {
+      "id": "ada27_dka_sglt2_wording",
+      "title": "DKA risk eğitimi önerisinden SGLT2 inhibitörleri çıkarıldı",
+      "summary": "Öneri 5.24 yeniden yazıldı.",
+      "oldRecommendation": "ADA 2026 öneri 5.24, SGLT2 inhibitörlerini doğrudan anıyordu.",
+      "newRecommendation": "DKA gelişme riski olan kişilere DKA’nın riskleri, belirtileri ve riski azaltma yolları anlatılır, keton ölçüm araçları sağlanır ve ketojenik beslenme önerilmez.",
+      "whatChanged": "Öneri, belirli bir ilaç grubuna bağlı olmaktan çıkarılıp DKA riski taşıyan herkese genişletildi.",
+      "clinicalImpact": "DKA eğitimi ve keton ölçüm aracı, SGLT2 inhibitörü kullanıp kullanmamasından bağımsız olarak riskli tüm hastalara verilmelidir.",
+      "changeType": "changedTerminology",
+      "importance": "moderate",
+      "evidenceLevel": "ADA 2027, Öneri 5.24",
+      "tags": [
+        "DKA",
+        "keton",
+        "SGLT2",
+        "ketojenik diyet"
+      ],
+      "sourceIds": [
+        "ada_soc_2026",
+        "ada_soc_2027_revisions"
+      ],
+      "relevantSetting": [
+        "outpatient",
+        "ward"
+      ],
+      "examRelevant": false
+    }
+  ]
+}
